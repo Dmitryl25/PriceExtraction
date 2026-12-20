@@ -1,0 +1,12 @@
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+model/
+results/
+*.csv
+
+bert_base/
+.venv-mlx/
+qwen_model/
+deberta_model/
